@@ -1,0 +1,6 @@
+SELECT f_name
+FROM fruit
+EXCEPT
+SELECT inv_name
+FROM inventory
+ORDER BY f_name;
